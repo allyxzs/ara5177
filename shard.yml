@@ -1,0 +1,10 @@
+name: ara5177
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pixel Art in Games Chronicler — pixel art in games chronicler with timeline, milestones, notes and retrospective (ARA 5177, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5177:
+    main: src/main.cr
