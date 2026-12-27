@@ -1,0 +1,33 @@
+{
+ "n": 5177,
+ "name": "Pixel Art in Games Chronicler",
+ "function": "pixel art in games chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#5e60ce",
+ "layout": "console",
+ "port": 51770,
+ "defaults": [
+  34.0,
+  8.5,
+  3.0,
+  6.0
+ ],
+ "result": [
+  25.5,
+  4.25,
+  26.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (pixel art sprites)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 30 h16 v16 H34 Z M66 30 h16 v16 H66 Z M50 46 h16 v16 H50 Z M34 62 h16 v16 H34 Z M66 62 h16 v16 H66 Z M50 78 h16 v16 H50 Z\" fill=\"#5e60ce\"/><path d=\"M26 22 h68 v76 H26 Z\" fill=\"none\" stroke=\"#5e60ce\" stroke-width=\"5\"/></svg>"
+}
